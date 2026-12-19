@@ -45,6 +45,15 @@ Mobile apps, developer tools and the infrastructure that runs them. In love with
     </td>
   </tr>
   <tr>
+    <td width="96" align="center"><a href="https://depeches.odzalasapp.fr/"><img src="https://s3.odzalasapp.fr/odzalasapp-preview/projects/depeches/icon/cmxp6iolx000rc801qjlh2a0g-icone-android.png" width="72" alt="Dépêches" /></a></td>
+    <td>
+      <b><a href="https://depeches.odzalasapp.fr/">Dépêches · Kiosque Afrique</a></b> · <i>African newspapers, free, in your pocket.</i><br/>
+      Dépêches brings more than 130 newspapers, news agencies and radio stations.<br/>
+      <a href="https://play.google.com/store/apps/details?id=com.princeodzalasapp.dpbrazza"><img src="https://img.shields.io/badge/Google_Play-414141?logo=googleplay&logoColor=white" alt="Google Play" /></a>
+      <a href="https://apps.apple.com/us/app/dépêches-africa-newsstand/id6846097683"><img src="https://img.shields.io/badge/App_Store-0D96F6?logo=appstore&logoColor=white" alt="App Store" /></a>
+    </td>
+  </tr>
+  <tr>
     <td width="96" align="center"><a href="https://stratum.odzalasapp.fr"><img src="https://s3.odzalasapp.fr/odzalasapp-preview/projects/stratum/icon/icon.png" width="72" alt="Stratum ECM Developer Pro" /></a></td>
     <td>
       <b><a href="https://stratum.odzalasapp.fr">Stratum ECM Developer Pro</a></b> · <i>Nuxeo development, inside IntelliJ IDEA and WebStorm.</i><br/>
@@ -57,13 +66,6 @@ Mobile apps, developer tools and the infrastructure that runs them. In love with
 ## 🛠️ Coming soon
 
 <table>
-  <tr>
-    <td width="96" align="center"><a href="https://depeches.odzalasapp.fr/"><img src="https://s3.odzalasapp.fr/odzalasapp-preview/projects/depeches/icon/cmxp6iolx000rc801qjlh2a0g-icone-android.png" width="72" alt="Dépêches" /></a></td>
-    <td>
-      <b><a href="https://depeches.odzalasapp.fr/">Dépêches · Kiosque Afrique</a></b> · <i>African newspapers, free, in your pocket.</i><br/>
-      Android and iOS.
-    </td>
-  </tr>
   <tr>
     <td width="96" align="center"><img src="https://s3.odzalasapp.fr/odzalasapp-preview/projects/automation/icon/icon.png" width="72" alt="Automation" /></td>
     <td>
